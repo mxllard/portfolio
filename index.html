@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mxllard's Roblox UGC Bundle Portfolio</title>
+<meta name="claude:search" content="A dark neon-pink portfolio website for a Roblox UGC creator who makes full avatar bundles. Visitors switch between Home, Bundles, Pricing and About tabs, browse cute and funny bundle previews with colourway galleries, work out a quote with a price calculator, and contact the creator on Discord.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,600;0,800;0,900;1,900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident creator showcase, loud but polished, like a creator's storefront banner
+   IDEA: a neon shop window for avatar bundles, each tab a lit display case
+   PICTURE: glowing pink ribbon swooshes and four-point sparkles behind a giant wordmark
+   COLOUR and TYPE: near-black #0b0509, hot pink #ff2fb9, white; Montserrat Black + Figtree
+   LAYOUT: fixed header with tabs and Discord pill, one panel at a time, floating Discord dock */
+:root{color-scheme:dark;--bg:#0b0509;--bg2:#140a11;--card:#170c14;--line:#3a2332;--ink:#fff;--mute:#c9b8c3;--pink:#ff2fb9;--pink2:#ff6fd0;--deep:#9c0f6c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;margin:0;line-height:1.05;text-wrap:balance}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--pink2);outline-offset:3px}
+.pk{color:var(--pink)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:radial-gradient(1200px 700px at 85% 20%,#3a0a2a 0,transparent 60%),radial-gradient(900px 600px at 10% 100%,#2a0820 0,transparent 60%),var(--bg)}
+.bg svg{position:absolute;right:-10%;top:0;width:90%;height:100%;min-width:700px}
+.spark{fill:var(--pink);filter:drop-shadow(0 0 10px #ff2fb9aa)}
+.tw{animation:tw 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes tw{50%{opacity:.45;transform:scale(.85)}}
+header{position:sticky;top:0;z-index:20;background:linear-gradient(#0b0509f2,#0b0509cc);backdrop-filter:blur(12px);border-bottom:1px solid #ffffff10}
+.hd{display:flex;align-items:center;gap:20px;padding-block:14px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font:900 26px/1 Montserrat,sans-serif;text-decoration:none;letter-spacing:.5px}
+.logo svg{width:34px;height:34px}
+nav{display:flex;gap:4px;margin-inline:auto;flex-wrap:wrap}
+nav button{background:none;border:0;padding:12px 16px;min-height:44px;font-weight:600;color:var(--mute);position:relative;transition:color .25s}
+nav button::after{content:"";position:absolute;left:16px;right:16px;bottom:4px;height:2px;border-radius:2px;background:var(--pink);box-shadow:0 0 10px var(--pink);transform:scaleX(0);transition:transform .3s ease}
+nav button:hover{color:#fff}
+nav button[aria-selected=true]{color:var(--pink)}
+nav button[aria-selected=true]::after{transform:scaleX(1)}
+.dc{display:flex;align-items:center;border:1.5px solid var(--pink);border-radius:999px;box-shadow:0 0 18px #ff2fb944,inset 0 0 12px #ff2fb922;overflow:hidden}
+.dc a,.dc button{display:flex;align-items:center;gap:8px;padding:9px 16px;min-height:44px;text-decoration:none;font-weight:700;background:none;border:0}
+.dc a:hover,.dc button:hover{background:#ff2fb91a}
+.dc .sep{width:1px;align-self:stretch;margin-block:10px;background:#ffffff40}
+.dc svg{width:22px;height:22px;flex:none}
+@media(max-width:860px){nav{order:3;width:100%;justify-content:center;margin:0}.dc{margin-left:auto}}
+@media(max-width:480px){.logo{font-size:21px}.dc a span{display:none}.dc a,.dc button{padding:9px 12px}}
+</style>
+<div class="bg" aria-hidden="true">
+<svg viewBox="0 0 1000 900" preserveAspectRatio="xMaxYMid slice">
+<defs>
+<linearGradient id="r1" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ff2fb9" stop-opacity="0"/><stop offset=".55" stop-color="#ff2fb9" stop-opacity=".85"/><stop offset="1" stop-color="#ff7dd6"/></linearGradient>
+<linearGradient id="r2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#9c0f6c" stop-opacity="0"/><stop offset="1" stop-color="#d4148f" stop-opacity=".8"/></linearGradient>
+<filter id="gl"><feGaussianBlur stdDeviation="8"/></filter>
+<path id="st" d="M0-50C4-12 12-4 50 0 12 4 4 12 0 50-4 12-12 4-50 0-12-4-4-12 0-50Z"/>
+</defs>
+<path d="M120 900C420 760 620 600 760 420 860 290 930 230 1000 200V260C930 300 870 360 790 470 640 670 430 820 220 900Z" fill="url(#r2)"/>
+<path d="M300 900C560 760 760 560 860 400 920 300 960 270 1000 255V285C965 305 930 340 880 420 770 600 590 780 380 900Z" fill="url(#r1)" filter="url(#gl)" opacity=".8"/>
+<path d="M300 900C560 760 760 560 860 400 920 300 960 270 1000 255V285C965 305 930 340 880 420 770 600 590 780 380 900Z" fill="url(#r1)"/>
+<path d="M0 900C300 840 560 760 760 640 860 580 940 560 1000 555V570C930 580 860 605 770 660 580 780 330 860 60 900Z" fill="url(#r1)" opacity=".6"/>
+<path d="M620 120C700 80 820 50 1000 40V60C840 70 720 100 640 135Z" fill="url(#r2)" opacity=".7"/>
+<g class="spark"><use href="#st" class="tw" transform="translate(560 230) scale(1.3)"/><use href="#st" class="tw" transform="translate(480 280) scale(.45)" style="animation-delay:1s"/><use href="#st" class="tw" transform="translate(650 480) scale(.9)" style="animation-delay:2s"/><use href="#st" class="tw" transform="translate(440 590) scale(.4)" style="animation-delay:.5s"/><use href="#st" class="tw" transform="translate(940 720) scale(.85)" style="animation-delay:1.5s"/><use href="#st" class="tw" transform="translate(800 815) scale(.6)" style="animation-delay:2.5s"/></g>
+</svg>
+</div>
+
+<header><div class="wrap hd">
+<a class="logo" href="#home" data-go="home" aria-label="Mxllard home"><svg viewBox="-55 -55 110 110" class="spark"><path d="M0-50C4-12 12-4 50 0 12 4 4 12 0 50-4 12-12 4-50 0-12-4-4-12 0-50Z"/><circle r="5" fill="#0b0509"/></svg>MXLLARD</a>
+<nav role="tablist" aria-label="Sections">
+<button role="tab" data-go="home" aria-selected="true">Home</button>
+<button role="tab" data-go="bundles" aria-selected="false">Bundles</button>
+<button role="tab" data-go="pricing" aria-selected="false">Pricing</button>
+<button role="tab" data-go="about" aria-selected="false">About</button>
+</nav>
+<div class="dc">
+<a href="https://discord.com/users/1041108717724237935" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#fff"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1c-.7-.3-1.4-.6-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.9-9.7-3.6-13.7ZM8 15.3c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.5 8 10.5s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></svg><span>Discord</span></a>
+<span class="sep"></span>
+<button class="copy" data-copy="mxllard" aria-label="Copy Discord username mxllard">mxllard <svg viewBox="0 0 24 24" fill="none" stroke="#ff2fb9" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button>
+</div>
+</div></header>
+
+<style>
+main{padding-bottom:120px}
+.panel{display:none}
+.panel.on{display:block;animation:in .45s cubic-bezier(.2,.7,.2,1) both}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.chip{display:inline-flex;align-items:center;gap:10px;border:1px solid #ffffff26;background:#ffffff08;border-radius:999px;padding:8px 18px;font:700 14px/1.2 Montserrat,sans-serif;letter-spacing:.3px}
+.chip i{width:20px;height:20px;background:var(--pink);border-radius:3px;transform:rotate(-12deg);display:grid;place-items:center}
+.chip i::after{content:"";width:6px;height:6px;background:var(--bg)}
+.sec-h{font-size:clamp(32px,5vw,52px);font-weight:900;margin:18px 0 14px}
+.lead{color:var(--mute);font-size:17px;max-width:68ch;margin:0}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;font:800 17px Montserrat,sans-serif;text-decoration:none;border:1.5px solid #ffffff3a;background:#0b0509aa;transition:transform .2s,box-shadow .2s}
+.btn.p{background:linear-gradient(180deg,#ff4fc4,#e8159f);border-color:transparent;color:#2a0019;box-shadow:0 0 30px #ff2fb977}
+.btn:hover{transform:translateY(-2px)}.btn.p:hover{box-shadow:0 0 44px #ff2fb9aa}
+.card{background:linear-gradient(180deg,#1b0e18cc,#120910cc);border:1px solid var(--line);border-radius:20px;backdrop-filter:blur(6px)}
+</style>
+<main class="wrap">
+
+<style>
+.hero{padding:clamp(40px,7vw,90px) 0 40px}
+.hero h1{font-weight:900;font-size:clamp(46px,9.5vw,112px);line-height:.95;margin:26px 0 22px;text-shadow:0 4px 30px #00000080}
+.hero h1 span{display:block}
+.hero h1 .b{font-style:italic;font-size:.82em}
+.hero h1 .pk{text-shadow:0 0 30px #ff2fb966}
+.hero .lead{font-size:clamp(17px,2vw,21px);max-width:60ch}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;max-width:820px;margin:30px 0}
+.feat{display:flex;gap:16px;align-items:center;padding:18px 20px}
+.feat svg{width:46px;height:46px;flex:none}
+.feat b{display:block;font-size:16px}.feat small{color:var(--mute);font-size:14px;line-height:1.4;display:block}
+.ctas{display:flex;gap:16px;flex-wrap:wrap}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:70px}
+.strip .card{padding:22px}
+.strip h3{font-size:19px;margin-bottom:8px}
+.strip p{margin:0;color:var(--mute);font-size:15px}
+</style>
+<section class="panel on" id="p-home" role="tabpanel" aria-label="Home">
+<div class="hero">
+<span class="chip"><i></i>ROBLOX UGC BUNDLE PORTFOLIO</span>
+<h1><span>MXLLARD'S</span><span class="pk">ROBLOX UGC</span><span class="b">BUNDLE PORTFOLIO</span></h1>
+<p class="lead">Custom-designed. Professionally rigged. Ready to publish. Every piece in this portfolio is a <b>complete avatar bundle</b>, not a single accessory or a lone head. Full bodies, built <span class="pk">from scratch</span>, shaped around your character and handed over clean enough to upload the moment you receive them.</p>
+<div class="feats">
+<div class="card feat"><svg viewBox="0 0 48 48" fill="none" stroke="#ff2fb9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 36 18 24l8 8 16-18"/><path d="M32 14h10v10"/></svg><div><b>Publishing costs <span class="pk">surpassed</span></b><small>Every bundle showcased here has far out-earned its publishing rebate amount.</small></div></div>
+<div class="card feat"><svg viewBox="0 0 48 48" fill="#ff2fb9"><path d="M14 6h20l10 12-20 26L4 18Z" opacity=".35"/><path d="M14 6h20l10 12H4Z"/><path d="M4 18h40L24 44Z" opacity=".75"/></svg><div><b>Premium quality</b><small>Obsessive attention to detail on mesh, texture and weights.</small></div></div>
+</div>
+<div class="ctas"><a class="btn p" href="#bundles" data-go="bundles">View Bundles <span aria-hidden="true">→</span></a><a class="btn" href="#about" data-go="about">Learn More <span aria-hidden="true">↓</span></a></div>
+</div>
+<div class="strip">
+<div class="card"><h3>Bundles, <span class="pk">only</span> bundles</h3><p>I specialise in full Roblox body bundles: head, torso and limbs designed as one character so everything fits, moves and sells together.</p></div>
+<div class="card"><h3>Proven to pay off</h3><p>These aren't concept pieces. Every bundle shown has gone live and earned back far more than it cost to publish.</p></div>
+<div class="card"><h3>From any reference</h3><p>A sketch, a turnaround sheet, a screenshot or a plushie photo. Send me what you've got and I'll turn it into a working avatar.</p></div>
+<div class="card"><h3>Insanely good value</h3><p>Full custom bundles from <b class="pk">7,500 Robux</b>. For hand-made, hand-rigged work, that is a steal.</p></div>
+</div>
+</section>
+
+<style>
+.seg{display:inline-flex;gap:6px;padding:6px;border-radius:999px;background:#ffffff0a;border:1px solid var(--line);margin:28px 0 18px;flex-wrap:wrap}
+.seg button{border:0;background:none;padding:10px 26px;min-height:44px;border-radius:999px;font:800 16px Montserrat,sans-serif;color:var(--mute);transition:background .3s,color .3s,box-shadow .3s}
+.seg button[aria-selected=true]{background:var(--pink);color:#2a0019;box-shadow:0 0 22px #ff2fb977}
+.sub{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.sub button{border:1px solid var(--line);background:#ffffff06;border-radius:14px;padding:10px 18px;min-height:44px;font-weight:700;color:var(--mute);transition:all .25s}
+.sub button[aria-selected=true]{border-color:var(--pink);color:#fff;background:#ff2fb91a}
+.fade{animation:in .4s cubic-bezier(.2,.7,.2,1) both}
+.bund{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:26px;padding:22px}
+@media(max-width:820px){.bund{grid-template-columns:minmax(0,1fr)}}
+.stage{aspect-ratio:4/3;border-radius:16px;overflow:hidden;background:radial-gradient(circle at 50% 40%,#2a1123,#120810);display:grid;place-items:center;position:relative;border:1px solid var(--line)}
+.stage img{width:100%;height:100%;object-fit:contain;animation:in .35s both}
+.stage.lit{aspect-ratio:auto;background:none;border:0;display:flex;justify-content:center;align-items:flex-start}
+.stage.lit img{width:auto;height:auto;max-width:100%;max-height:72vh;border-radius:16px;display:block}
+.ph{display:grid;place-items:center;gap:8px;text-align:center;color:#8e7486;font-size:14px;padding:20px}
+.ph svg{width:54px;height:54px;opacity:.6}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:10px;margin-top:12px}
+.thumbs button{aspect-ratio:1;border-radius:12px;border:1.5px solid var(--line);background:#160a13;padding:0;overflow:hidden;font-size:12px;color:var(--mute);font-weight:600;transition:border-color .2s,transform .2s}
+.thumbs button:hover{transform:translateY(-2px)}
+.thumbs button[aria-pressed=true]{border-color:var(--pink);box-shadow:0 0 14px #ff2fb966}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.info h3{font-size:clamp(26px,3.2vw,36px);font-weight:900;margin:6px 0 12px}
+.info p{color:var(--mute);margin:0 0 14px}
+.tag{display:inline-block;font:700 13px Figtree,sans-serif;color:var(--pink2);background:#ff2fb918;border:1px solid #ff2fb944;border-radius:999px;padding:4px 12px}
+.ticks{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px}
+.ticks li{padding-left:28px;position:relative;font-size:15px}
+.ticks li::before{content:"";position:absolute;left:0;top:4px;width:16px;height:16px;border-radius:50%;background:var(--pink);box-shadow:0 0 10px var(--pink);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='8'/%3E%3C/svg%3E")}
+.ticks li::after{content:"";position:absolute;left:5px;top:7px;width:5px;height:8px;border:solid #2a0019;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.cname{margin-top:10px;font-weight:700;font-size:15px}
+.s3{aspect-ratio:1/1;max-height:560px;width:100%;cursor:grab;touch-action:pan-y;background:radial-gradient(circle at 50% 42%,#3a1230,#120810 70%)}
+.s3:active{cursor:grabbing}
+.s3::after{content:"";position:absolute;left:22%;right:22%;bottom:9%;height:8%;border-radius:50%;background:radial-gradient(#ff2fb955,transparent 70%);pointer-events:none}
+.s3 canvas{position:absolute;inset:0;width:100%!important;height:100%!important;display:block}
+.s3 .hint,.s3 .load{position:absolute;left:50%;transform:translateX(-50%);font-size:13px;font-weight:600;color:var(--mute);background:#0b0509b0;border:1px solid var(--line);border-radius:999px;padding:5px 14px;white-space:nowrap;pointer-events:none;z-index:2}
+.s3 .hint{bottom:12px}.s3 .load{top:50%;transform:translate(-50%,-50%)}
+.sws{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))}
+.thumbs .sw{aspect-ratio:auto;min-height:48px;display:flex;align-items:center;gap:8px;padding:0 12px;font-size:14px;font-weight:700;color:#fff}
+.sw i{width:20px;height:20px;border-radius:50%;flex:none;border:2px solid #ffffff55}
+</style>
+<section class="panel" id="p-bundles" role="tabpanel" aria-label="Bundles">
+<span class="chip"><i></i>BUNDLE PREVIEWS</span>
+<h2 class="sec-h">The <span class="pk">bundle</span> showcase</h2>
+<p class="lead">Every character below is a full avatar bundle, designed, textured and rigged by me, and every single one has sailed past its publishing rebate amount. Pick a vibe, then pick a bundle.</p>
+<div class="seg" role="tablist" id="cats"></div>
+<div id="subs" class="sub" role="tablist"></div>
+<div id="show"></div>
+</section>
+
+<style>
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:30px}
+.price{padding:28px}
+.price.main{border-color:var(--pink);box-shadow:0 0 40px #ff2fb933,inset 0 0 30px #ff2fb914}
+.price h3{font-size:20px;margin-bottom:10px}
+.amt{font:900 clamp(42px,6vw,60px)/1 Montserrat,sans-serif;white-space:nowrap;display:flex;align-items:center;gap:10px}
+.amt small{font-size:18px;font-weight:700;color:var(--mute)}
+.rbx{width:.7em;height:.7em;flex:none}
+.price p{color:var(--mute);margin:14px 0 0}
+.calc{margin-top:18px;padding:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+@media(max-width:720px){.calc{grid-template-columns:minmax(0,1fr)}}
+.calc h3{font-size:24px;margin-bottom:8px}
+.step{display:flex;align-items:center;gap:14px;margin-top:16px}
+.step button{width:48px;height:48px;border-radius:14px;border:1px solid var(--pink);background:#ff2fb914;font-size:24px;font-weight:800}
+.step button:disabled{opacity:.35;cursor:default}
+.step output{font:900 34px Montserrat,sans-serif;min-width:2ch;text-align:center}
+.total{text-align:right}
+@media(max-width:720px){.total{text-align:left}}
+.total .amt{justify-content:inherit;color:var(--pink);text-shadow:0 0 24px #ff2fb966}
+@media(min-width:721px){.total .amt{justify-content:flex-end}}
+.total small{display:block;color:var(--mute);margin-top:8px}
+.cheap{margin-top:18px;padding:24px 28px;display:flex;gap:18px;align-items:center}
+.cheap svg{width:44px;height:44px;flex:none}
+.cheap p{margin:0;color:var(--mute)}.cheap b{color:#fff}
+</style>
+<section class="panel" id="p-pricing" role="tabpanel" aria-label="Pricing">
+<span class="chip"><i></i>PRICING</span>
+<h2 class="sec-h">Simple, honest, <span class="pk">ridiculously cheap</span></h2>
+<p class="lead">No hidden fees, no "rigging extra", no surprise charges for fixes. One flat price gets you a complete custom bundle, and extra colourways are priced so low that launching a whole range costs less than most creators charge for one body.</p>
+<div class="prices">
+<div class="card price main"><h3>Base bundle</h3><div class="amt"><svg class="rbx" viewBox="0 0 24 24" fill="#ff2fb9"><path d="M5 1 23 5 19 23 1 19Z"/><path d="M9.5 8.5l6 1.3-1.3 6-6-1.3Z" fill="#0b0509"/></svg>7,500<small>Robux</small></div><p>A full custom avatar bundle from your reference: modelled, textured, manually rigged and checked against Roblox's requirements so it's ready to submit the moment it lands in your inbox.</p></div>
+<div class="card price"><h3>Each extra colourway</h3><div class="amt"><svg class="rbx" viewBox="0 0 24 24" fill="#ff2fb9"><path d="M5 1 23 5 19 23 1 19Z"/><path d="M9.5 8.5l6 1.3-1.3 6-6-1.3Z" fill="#0b0509"/></svg>+2,500<small>Robux</small></div><p>Turn one bundle into a full collection. Each extra colourway is a fresh, hand-painted texture set on the same flawless rig, perfect for releasing a range that buyers want to collect.</p></div>
+</div>
+<div class="card calc">
+<div><h3>Build your quote</h3><p class="lead" style="font-size:15px">How many extra colourways do you want on top of the base bundle?</p>
+<div class="step"><button id="minus" aria-label="Fewer colourways">−</button><output id="n" aria-live="polite">0</output><button id="plus" aria-label="More colourways">+</button><span style="color:var(--mute)">extra colourways</span></div></div>
+<div class="total"><div class="amt" id="tot"></div><small id="tdesc"></small></div>
+</div>
+<div class="card cheap"><svg viewBox="0 0 48 48" fill="none" stroke="#ff2fb9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 4 8 10v12c0 10 7 18 16 22 9-4 16-12 16-22V10Z"/><path d="m16 24 6 6 10-12"/></svg><p><b>Why so cheap?</b> Because I'd rather build a long list of happy repeat clients than squeeze one big payment. You're getting design, texturing and hand rigging from one person, for a fraction of what studios charge for the rig alone. Message me on Discord before I come to my senses and raise them.</p></div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:30px}
+@media(max-width:820px){.about{grid-template-columns:minmax(0,1fr)}}
+.about .big{padding:30px}
+.about .big p{color:var(--mute);margin:0 0 14px;font-size:17px}
+.about .big p b{color:#fff}
+.steps{display:grid;gap:14px}
+.steps .card{padding:20px 22px;display:flex;gap:16px;align-items:flex-start}
+.steps svg{width:40px;height:40px;flex:none}
+.steps h3{font-size:18px;margin-bottom:4px}
+.steps p{margin:0;color:var(--mute);font-size:15px}
+.promise{margin-top:22px;padding:30px;text-align:center;border-color:var(--pink);box-shadow:0 0 40px #ff2fb926}
+.promise h3{font-size:clamp(24px,3.4vw,36px);font-weight:900}
+.promise p{color:var(--mute);margin:12px auto 22px;max-width:60ch}
+</style>
+<section class="panel" id="p-about" role="tabpanel" aria-label="About">
+<span class="chip"><i></i>ABOUT ME</span>
+<h2 class="sec-h">Hi, I'm <span class="pk">Mxllard</span></h2>
+<div class="about">
+<div class="card big">
+<p>I'm a Roblox UGC creator who lives and breathes <b>full avatar bundles</b>. I don't do half-jobs and I don't hand you something that "mostly works". I <b>design, texture and rig everything from scratch</b>, building each character by hand in Blender so every curve, seam and joint is exactly where it should be.</p>
+<p>I <b>don't use Auto Setup</b>. Ever. Auto Setup guesses, and guesses are where broken cages, floating limbs and rejected uploads come from. I set up every bundle myself, by hand, so it deforms properly, animates cleanly and passes validation first time.</p>
+<p>What you get is a product with <b>zero errors, fully ready to submit</b>. No fixing, no re-exporting, no back-and-forth with the validator. Just upload and publish.</p>
+</div>
+<div class="steps">
+<div class="card"><svg viewBox="0 0 40 40" fill="none" stroke="#ff2fb9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="7" width="30" height="24" rx="4"/><circle cx="14" cy="16" r="3"/><path d="m5 27 9-8 7 6 5-4 9 7"/></svg><div><h3>Send any reference</h3><p>A drawing, a turnaround sheet, a meme, a plushie, a screenshot. If you can show it to me, I can build it.</p></div></div>
+<div class="card"><svg viewBox="0 0 40 40" fill="none" stroke="#ff2fb9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4 34 12v16L20 36 6 28V12Z"/><path d="M6 12l14 8 14-8M20 20v16"/></svg><div><h3>Designed and modelled</h3><p>Shaped from scratch to Roblox's body proportions, keeping your character's charm intact.</p></div></div>
+<div class="card"><svg viewBox="0 0 40 40" fill="none" stroke="#ff2fb9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M27 5 35 13 16 32H8v-8Z"/><path d="m22 10 8 8"/></svg><div><h3>Textured by hand</h3><p>Clean, crisp textures and as many colourways as you want for a full collection.</p></div></div>
+<div class="card"><svg viewBox="0 0 40 40" fill="none" stroke="#ff2fb9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="8" r="4"/><path d="M20 12v12M20 24l-7 11M20 24l7 11M9 17h22"/></svg><div><h3>Rigged manually</h3><p>Bones, cages and attachments set up by me, not Auto Setup. Delivered with zero errors.</p></div></div>
+</div>
+</div>
+<div class="card promise"><h3>Ready to submit, <span class="pk">guaranteed</span></h3><p>Message me your reference on Discord and I'll tell you exactly what I can make, how long it'll take and what it'll cost. No pressure, no commitment.</p><a class="btn p" href="https://discord.com/users/1041108717724237935" target="_blank" rel="noopener">Talk to me on Discord <span aria-hidden="true">→</span></a></div>
+</section>
+</main>
+
+<style>
+.dock{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:30;display:flex;align-items:center;gap:4px;padding:6px 6px 6px 18px;border-radius:999px;background:#160a13ee;border:1.5px solid var(--pink);box-shadow:0 0 30px #ff2fb955;backdrop-filter:blur(10px);animation:in .6s .4s both}
+.dock span{font-weight:700;font-size:14px;margin-right:6px}
+.dock a,.dock button{display:flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:0;font-weight:800;font-size:14px;text-decoration:none}
+.dock a{background:var(--pink);color:#2a0019}
+.dock button{background:#ffffff12}
+@media(max-width:520px){.dock{left:12px;right:12px;justify-content:center;padding-left:12px}.dock span{display:none}}
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);opacity:0;background:var(--pink);color:#2a0019;font-weight:800;padding:10px 20px;border-radius:999px;transition:all .3s;z-index:40;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+footer{color:#8e7486;font-size:13px;text-align:center;padding:0 16px 110px}
+</style>
+<div class="dock" role="complementary" aria-label="Contact"><span>Talk to me on Discord</span><a href="https://discord.com/users/1041108717724237935" target="_blank" rel="noopener">Open Discord</a><button class="copy" data-copy="mxllard" aria-label="Copy Discord username mxllard">Copy “mxllard”</button></div>
+<div class="toast" id="toast" role="status">Copied “mxllard” to clipboard</div>
+<footer>© Mxllard · Roblox UGC bundles · Not affiliated with Roblox Corporation</footer>
+
+<script>
+{
+// Bundle images get dropped in here, keyed by slot id
+const IMG={'hkgb-front':'hkgb/front.jpg','hkgb-three-quarter':'hkgb/three-quarter.jpg','hkgb-side':'hkgb/side.jpg','hkgb-back':'hkgb/back.jpg','mm-front':'mm/front.jpg','mm-right':'mm/right.jpg','mm-back':'mm/back.jpg','mm-left':'mm/left.jpg'};
+
+const PH='<div class="ph"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="5" y="9" width="38" height="30" rx="5"/><circle cx="17" cy="20" r="4"/><path d="m5 34 12-10 9 8 6-5 11 9"/></svg>';
+const CATS=[
+ {id:'cute',name:'Cute',bundles:[
+  {id:'hkgb',name:'Hello Kitty x Gloomy Bear',tag:'Cute · Collab-style bundle',desc:'Two iconic aesthetics collide in one bundle: the sweetness of Hello Kitty fused with Gloomy Bear\'s chaotic, slightly unhinged charm. Soft rounded shapes, adorable proportions and a cheeky twist that makes it stand out in the catalogue.',ticks:['Full body bundle, designed from scratch','Hand-painted textures with crisp detail','Manually rigged, no Auto Setup','Out-earned its publishing rebate'],slots:[['hkgb-front','Front'],['hkgb-three-quarter','Three-quarter'],['hkgb-side','Side'],['hkgb-back','Back']]},
+  {id:'dino',name:'Baby Dino',tag:'Cute · 6 colourways',desc:'A chunky, chibi baby dinosaur with a squishy round body and the cutest little face on the platform. Released as a full collection of six colourways, each one hand-painted on the same flawless rig so buyers can collect them all.',ticks:['6 colourways on one rig','Chibi proportions built for Roblox animations','Manually rigged, no Auto Setup','Out-earned its publishing rebate'],three:'dino',slots:[['green','Green','#5fd35a'],['pink','Pink','#ff8fcf'],['blue','Blue','#5aa8ff'],['red','Red','#ff4b4b'],['black','Black','#2b2b2b'],['galaxy','Galaxy','conic-gradient(#3a1c8f,#ff2fb9,#1c64ff,#7a2cff,#3a1c8f)']]}
+ ]},
+ {id:'funny',name:'Funny',bundles:[
+  {id:'mm',name:'M&M Man',tag:'Funny · Meme bundle',desc:'A walking, waving candy-shell legend. Big round body, tiny arms and legs, and pure meme energy. The kind of bundle people buy just to make their friends laugh in every server they join.',ticks:['Full body bundle, designed from scratch','Glossy candy-shell textures','Manually rigged, no Auto Setup','Out-earned its publishing rebate'],slots:[['mm-front','Front'],['mm-right','Right'],['mm-back','Back'],['mm-left','Left']]},
+  {id:'alien',name:'Skinny Alien',tag:'Funny · Meme bundle',desc:'Long, lanky and gloriously weird. This skinny alien stretches Roblox proportions to their limit while still moving smoothly in every emote, a perfect mix of creepy and hilarious that players can\'t stop wearing.',ticks:['Extreme proportions, clean deformation','Detailed, hand-made textures','Manually rigged, no Auto Setup','Out-earned its publishing rebate'],three:'alien',slots:[['color','Skinny Alien','#a08a70']]}
+ ]}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let cat=0,bun=0,slot=0;
+const $=id=>document.getElementById(id);
+function media(id,label,big){return IMG[id]?`<img src="${IMG[id]}" alt="${esc(label)}">`:big?PH+`<span>${esc(label)} image coming soon</span></div>`:esc(label)}
+function renderShow(){
+ const b=CATS[cat].bundles[bun],[sid,slabel]=b.slots[slot];
+ const th=b.three&&b.slots.length>1?b.slots.map(([id,l,c],i)=>`<button class="sw" data-s="${i}" aria-pressed="${i===slot}"><i style="background:${c}"></i>${esc(l)}</button>`).join(''):b.slots.map(([id,l],i)=>`<button data-s="${i}" aria-pressed="${i===slot}" aria-label="${esc(l)}">${media(id,l,0)}</button>`).join('');
+ $('show').innerHTML=`<div class="card bund fade"><div><div class="stage${b.three?' s3':''}${IMG[sid]?' lit':''}" id="stage">${b.three?'':media(sid,b.name+' '+slabel,1)}</div>${th?`<div class="thumbs${b.three?' sws':''}">${th}</div>`:''}</div>
+ <div class="info"><span class="tag">${esc(b.tag)}</span><h3>${esc(b.name)}</h3><p>${esc(b.desc)}</p>${b.slots.length>3?`<div class="cname">Showing: <span class="pk">${esc(slabel)}</span></div>`:''}<ul class="ticks">${b.ticks.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div></div>`;
+ if(b.three){window.v3Req=[$('stage'),b.three,sid];window.Viewer3D&&window.Viewer3D.mount($('stage'),b.three,sid)}
+ else window.Viewer3D&&window.Viewer3D.pause();
+}
+function renderSubs(){
+ $('subs').innerHTML=CATS[cat].bundles.map((b,i)=>`<button role="tab" data-b="${i}" aria-selected="${i===bun}">${esc(b.name)}</button>`).join('');
+ $('subs').classList.remove('fade');void $('subs').offsetWidth;$('subs').classList.add('fade');
+ renderShow();
+}
+$('cats').innerHTML=CATS.map((c,i)=>`<button role="tab" data-c="${i}" aria-selected="${i===0}">${c.name}</button>`).join('');
+$('cats').addEventListener('click',e=>{const t=e.target.closest('[data-c]');if(!t)return;cat=+t.dataset.c;bun=0;slot=0;$('cats').querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===t));renderSubs()});
+$('subs').addEventListener('click',e=>{const t=e.target.closest('[data-b]');if(!t)return;bun=+t.dataset.b;slot=0;renderSubs()});
+$('show').addEventListener('click',e=>{const t=e.target.closest('[data-s]');if(!t)return;slot=+t.dataset.s;renderShow()});
+renderSubs();
+
+// Tabs with hash routing
+const TABS=['home','bundles','pricing','about'];
+function go(t,push){
+ if(!TABS.includes(t))t='home';
+ document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id==='p-'+t));
+ document.querySelectorAll('nav [data-go]').forEach(b=>b.setAttribute('aria-selected',b.dataset.go===t));
+ if(push&&location.hash!=='#'+t)try{history.replaceState(null,'','#'+t)}catch(e){location.hash=t}
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-go]');if(!t)return;e.preventDefault();go(t.dataset.go,1)});
+addEventListener('hashchange',()=>go(location.hash.slice(1)));
+go(location.hash.slice(1));
+
+// Pricing calculator
+let n=0;const BASE=7500,EXTRA=2500,R='<svg class="rbx" viewBox="0 0 24 24" fill="#ff2fb9"><path d="M5 1 23 5 19 23 1 19Z"/><path d="M9.5 8.5l6 1.3-1.3 6-6-1.3Z" fill="#0b0509"/></svg>';
+function calc(){$('n').textContent=n;$('minus').disabled=n<=0;$('plus').disabled=n>=10;
+ $('tot').innerHTML=R+(BASE+EXTRA*n).toLocaleString('en-GB');
+ $('tdesc').textContent=n?`Base bundle + ${n} extra colourway${n>1?'s':''} = ${n+1} colourways in total`:'Base bundle, one colourway';}
+$('minus').onclick=()=>{n=Math.max(0,n-1);calc()};$('plus').onclick=()=>{n=Math.min(10,n+1);calc()};calc();
+
+// Copy username
+let tt;
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{
+ let ok=true;try{await navigator.clipboard.writeText(b.dataset.copy)}catch(e){ok=false}
+ const el=$('toast');el.textContent=ok?'Copied “mxllard” to clipboard':'Discord username: mxllard';el.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>el.classList.remove('on'),1800);
+}));
+}
+</script>
+<script type="module">
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+{
+const SPIN=0.45,RESUME=1000; // spin speed (radians/sec); idle spin resumes 1s after release
+const wrap=document.createElement('div');wrap.style.cssText='position:absolute;inset:0';
+const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.outputColorSpace=THREE.SRGBColorSpace;
+wrap.appendChild(renderer.domElement);
+const load=document.createElement('div');load.className='load';load.textContent='Loading model…';
+const hint=document.createElement('div');hint.className='hint';hint.textContent='Click and drag to spin';
+wrap.append(load,hint);
+const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(30,1,.1,100);
+scene.add(new THREE.HemisphereLight(0xffffff,0x5a2048,1.5));
+const key=new THREE.DirectionalLight(0xffffff,1.8);key.position.set(3,5,6);scene.add(key);
+const rim=new THREE.DirectionalLight(0xff4fc4,2.2);rim.position.set(-5,3,-5);scene.add(rim);
+const pivot=new THREE.Group(),tilt=new THREE.Group();tilt.add(pivot);scene.add(tilt);
+const mat=new THREE.MeshStandardMaterial({roughness:.65,metalness:0});
+const tl=new THREE.TextureLoader(),tex={},meshes={};let curMesh=null;
+const b64=(s,T)=>{const bin=atob(s),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return new T(u.buffer)};
+function getMesh(base){
+ if(!meshes[base])meshes[base]=fetch(base+'/mesh.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{
+  const g=new THREE.BufferGeometry();
+  g.setAttribute('position',new THREE.BufferAttribute(b64(d.pos,Float32Array),3));
+  g.setAttribute('uv',new THREE.BufferAttribute(b64(d.uv,Float32Array),2));
+  g.setAttribute('normal',new THREE.BufferAttribute(b64(d.nor,Float32Array),3));
+  g.computeBoundingBox();const bb=g.boundingBox,c=bb.getCenter(new THREE.Vector3()),sz=bb.getSize(new THREE.Vector3());
+  const k=2.6/Math.max(sz.y,sz.x*.85);g.translate(-c.x,-c.y,-c.z);g.scale(k,k,k);
+  return new THREE.Mesh(g,mat)});
+ return meshes[base];
+}
+function getTex(key){
+ if(!tex[key])tex[key]=tl.loadAsync(key+'.jpg').then(t=>{t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=renderer.capabilities.getMaxAnisotropy();return t});
+ return tex[key];
+}
+let want=null,host=null,raf=0,last=0,drag=false,resumeAt=0,px=0,py=0,vel=0;
+function size(){if(!host)return;const w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();cam.position.set(0,.2,6.4);cam.lookAt(0,0,0)}
+const ro=new ResizeObserver(size);
+function tick(t){
+ raf=requestAnimationFrame(tick);
+ const dt=Math.min((t-last)/1000||0,.05);last=t;
+ if(!drag){
+  if(Math.abs(vel)>.0005){pivot.rotation.y+=vel;vel*=.9}
+  if(performance.now()>resumeAt)pivot.rotation.y+=SPIN*dt;
+ }
+ renderer.render(scene,cam);
+}
+async function mount(el,base,id){
+ const key=base+'/'+id;want=key;
+ if(host!==el){host=el;el.appendChild(wrap);ro.disconnect();ro.observe(el);size()}
+ if(!raf){last=performance.now();raf=requestAnimationFrame(tick)}
+ load.style.display='';load.textContent='Loading model…';
+ try{
+  const [m,t]=await Promise.all([getMesh(base),getTex(key)]);if(want!==key)return;
+  if(curMesh!==m){if(curMesh)pivot.remove(curMesh);pivot.add(m);curMesh=m;pivot.rotation.y=0;tilt.rotation.x=0}
+  mat.map=t;mat.needsUpdate=true;load.style.display='none';
+ }catch(e){if(want===key)load.textContent='Model failed to load';console.error(e)}
+}
+function pause(){cancelAnimationFrame(raf);raf=0;host=null;ro.disconnect()}
+wrap.addEventListener('pointerdown',e=>{drag=true;vel=0;px=e.clientX;py=e.clientY;try{wrap.setPointerCapture(e.pointerId)}catch(_){}hint.style.opacity=0});
+wrap.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-px,dy=e.clientY-py;px=e.clientX;py=e.clientY;vel=dx*.01;pivot.rotation.y+=vel;tilt.rotation.x=Math.max(-.5,Math.min(.5,tilt.rotation.x+dy*.006))});
+const up=()=>{if(!drag)return;drag=false;resumeAt=performance.now()+RESUME};
+wrap.addEventListener('pointerup',up);wrap.addEventListener('pointercancel',up);wrap.addEventListener('lostpointercapture',up);
+window.Viewer3D={mount,pause};
+if(window.v3Req&&document.contains(window.v3Req[0]))mount(...window.v3Req);
+}
+</script>
+</body>
+</html>
